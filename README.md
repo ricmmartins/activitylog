@@ -88,6 +88,7 @@ A five-part series on choosing models and services for AI applications on Azure,
 - [Demystifying Microsoft Entra ID, Tenants and Azure Subscriptions](https://techcommunity.microsoft.com/t5/startups-at-microsoft/demystifying-microsoft-entra-id-tenants-and-azure-subscriptions/ba-p/4155261)
 
 ### Networking & Infrastructure
+- [Azure for AWS engineers: the concept differences that trip everyone up](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/azure-for-aws-engineers-the-concept-differences-that-trip-everyone-up/4582085)
 - [Azure routing preference: A hidden lever for performance vs. cost trade-offs](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/azure-routing-preference-a-hidden-lever-for-performance-vs-cost-trade-offs/4451425)
 - [Azure capacity planning: Using quotas, reservations, vmss instance mix, and compute fleet](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/azure-capacity-planning-using-quotas-reservations-vmss-instance-mix-and-compute-/4464893)
 - [Azure Support Slack Bot on Azure Container Apps: Production-ready guide](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/azure-support-slack-bot-on-azure-container-apps-production-ready-guide/4436423)
@@ -148,6 +149,7 @@ Official training modules authored for Microsoft Learn:
 
 ## 📚 Microsoft Architecture Center
 
+- [Map threats to your IT environment](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/map-threats-it-environment) (article owner; content and diagram updates in review)
 - [Implement an open-source jump server solution on Azure](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/infrastructure/apache-guacamole)
 
 ---
